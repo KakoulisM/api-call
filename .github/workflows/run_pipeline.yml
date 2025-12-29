@@ -1,0 +1,56 @@
+name: Run Pipeline in Container
+
+on:
+  workflow_dispatch:
+    inputs:
+      no_upload:
+        description: 'Set to true to skip uploading summaries to MongoDB'
+        required: false
+        default: 'false'
+      use_mongo_secret:
+        description: 'Set to true to inject MONGODB_URI from repository secrets'
+        required: false
+        default: 'true'
+
+jobs:
+  build-and-run:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v2
+
+      - name: Cache pip
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
+
+      - name: Build Docker image
+        run: |
+          docker build -t api-fetcher:latest .
+
+      - name: Run pipeline inside container
+        env:
+          NO_UPLOAD: ${{ github.event.inputs.no_upload }}
+          USE_MONGO_SECRET: ${{ github.event.inputs.use_mongo_secret }}
+          # MONGODB_URI must be configured in repository Secrets when USE_MONGO_SECRET is true
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+        run: |
+          # Create a data directory so container can write outputs
+          mkdir -p $GITHUB_WORKSPACE/data
+
+          # If the user supplied 'true' for no_upload, pass --no-upload
+          DOCKER_ENV_ARGS=""
+          if [ "${USE_MONGO_SECRET}" = "true" ] && [ -n "${MONGODB_URI}" ]; then
+            DOCKER_ENV_ARGS+=" -e MONGODB_URI='${MONGODB_URI}'"
+          fi
+
+          if [ "${NO_UPLOAD}" = "true" ]; then
+            eval docker run --rm ${DOCKER_ENV_ARGS} -v $GITHUB_WORKSPACE/data:/app/data api-fetcher:latest python scripts/run_latest_pipeline.py --no-upload
+          else
+            eval docker run --rm ${DOCKER_ENV_ARGS} -v $GITHUB_WORKSPACE/data:/app/data api-fetcher:latest python scripts/run_latest_pipeline.py
+          fi

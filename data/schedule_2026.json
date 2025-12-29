@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Australian Grand Prix",
+    "country": "Australia",
+    "start_date": "2026-03-06",
+    "end_date": "2026-03-08",
+    "end_timestamp_utc": "2026-03-08T12:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/australia",
+    "tz": "Australia/Sydney"
+  },
+  {
+    "name": "Chinese Grand Prix",
+    "country": "China",
+    "start_date": "2026-03-13",
+    "end_date": "2026-03-15",
+    "end_timestamp_utc": "2026-03-15T15:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/china",
+    "tz": "Asia/Shanghai"
+  },
+  {
+    "name": "Japanese Grand Prix",
+    "country": "Japan",
+    "start_date": "2026-03-27",
+    "end_date": "2026-03-29",
+    "end_timestamp_utc": "2026-03-29T14:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/japan",
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "name": "Bahrain Grand Prix",
+    "country": "Bahrain",
+    "start_date": "2026-04-10",
+    "end_date": "2026-04-12",
+    "end_timestamp_utc": "2026-04-12T20:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/bahrain",
+    "tz": "Asia/Bahrain"
+  },
+  {
+    "name": "Saudi Arabian Grand Prix",
+    "country": "Saudi Arabia",
+    "start_date": "2026-04-17",
+    "end_date": "2026-04-19",
+    "end_timestamp_utc": "2026-04-19T20:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/saudi-arabia",
+    "tz": "Asia/Riyadh"
+  },
+  {
+    "name": "Miami Grand Prix",
+    "country": "USA",
+    "start_date": "2026-05-01",
+    "end_date": "2026-05-03",
+    "end_timestamp_utc": "2026-05-04T03:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/miami",
+    "tz": "America/New_York"
+  },
+  {
+    "name": "Canadian Grand Prix",
+    "country": "Canada",
+    "start_date": "2026-05-22",
+    "end_date": "2026-05-24",
+    "end_timestamp_utc": "2026-05-25T03:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/canada",
+    "tz": "America/Toronto"
+  },
+  {
+    "name": "Monaco Grand Prix",
+    "country": "Monaco",
+    "start_date": "2026-06-05",
+    "end_date": "2026-06-07",
+    "end_timestamp_utc": "2026-06-07T21:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/monaco",
+    "tz": "Europe/Monaco"
+  },
+  {
+    "name": "Barcelona-Catalunya",
+    "country": "Spain",
+    "start_date": "2026-06-12",
+    "end_date": "2026-06-14",
+    "end_timestamp_utc": "2026-06-14T21:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/barcelona-catalunya",
+    "tz": "Europe/Madrid"
+  },
+  {
+    "name": "Austrian Grand Prix",
+    "country": "Austria",
+    "start_date": "2026-06-26",
+    "end_date": "2026-06-28",
+    "end_timestamp_utc": "2026-06-28T21:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/austria",
+    "tz": "Europe/Vienna"
+  },
+  {
+    "name": "British Grand Prix",
+    "country": "UK",
+    "start_date": "2026-07-03",
+    "end_date": "2026-07-05",
+    "end_timestamp_utc": "2026-07-05T22:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/great-britain",
+    "tz": "Europe/London"
+  },
+  {
+    "name": "Belgian Grand Prix",
+    "country": "Belgium",
+    "start_date": "2026-07-17",
+    "end_date": "2026-07-19",
+    "end_timestamp_utc": "2026-07-19T21:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/belgium",
+    "tz": "Europe/Brussels"
+  },
+  {
+    "name": "Hungarian Grand Prix",
+    "country": "Hungary",
+    "start_date": "2026-07-24",
+    "end_date": "2026-07-26",
+    "end_timestamp_utc": "2026-07-26T21:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/hungary",
+    "tz": "Europe/Budapest"
+  },
+  {
+    "name": "Dutch Grand Prix",
+    "country": "Netherlands",
+    "start_date": "2026-08-21",
+    "end_date": "2026-08-23",
+    "end_timestamp_utc": "2026-08-23T21:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/netherlands",
+    "tz": "Europe/Amsterdam"
+  },
+  {
+    "name": "Italian Grand Prix",
+    "country": "Italy",
+    "start_date": "2026-09-04",
+    "end_date": "2026-09-06",
+    "end_timestamp_utc": "2026-09-06T21:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/italy",
+    "tz": "Europe/Rome"
+  },
+  {
+    "name": "Spanish Grand Prix",
+    "country": "Spain",
+    "start_date": "2026-09-11",
+    "end_date": "2026-09-13",
+    "end_timestamp_utc": "2026-09-13T21:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/spain",
+    "tz": "Europe/Madrid"
+  },
+  {
+    "name": "Azerbaijan Grand Prix",
+    "country": "Azerbaijan",
+    "start_date": "2026-09-24",
+    "end_date": "2026-09-26",
+    "end_timestamp_utc": "2026-09-26T19:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/azerbaijan",
+    "tz": "Asia/Baku"
+  },
+  {
+    "name": "Singapore Grand Prix",
+    "country": "Singapore",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-11",
+    "end_timestamp_utc": "2026-10-11T15:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/singapore",
+    "tz": "Asia/Singapore"
+  },
+  {
+    "name": "United States Grand Prix",
+    "country": "USA",
+    "start_date": "2026-10-23",
+    "end_date": "2026-10-25",
+    "end_timestamp_utc": "2026-10-26T04:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/united-states",
+    "tz": "America/Chicago"
+  },
+  {
+    "name": "Mexico City Grand Prix",
+    "country": "Mexico",
+    "start_date": "2026-10-30",
+    "end_date": "2026-11-01",
+    "end_timestamp_utc": "2026-11-02T05:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/mexico",
+    "tz": "America/Mexico_City"
+  },
+  {
+    "name": "S\u00e3o Paulo Grand Prix",
+    "country": "Brazil",
+    "start_date": "2026-11-06",
+    "end_date": "2026-11-08",
+    "end_timestamp_utc": "2026-11-09T02:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/brazil",
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "name": "Las Vegas Grand Prix",
+    "country": "USA",
+    "start_date": "2026-11-19",
+    "end_date": "2026-11-21",
+    "end_timestamp_utc": "2026-11-22T07:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/las-vegas",
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "name": "Qatar Grand Prix",
+    "country": "Qatar",
+    "start_date": "2026-11-27",
+    "end_date": "2026-11-29",
+    "end_timestamp_utc": "2026-11-29T20:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/qatar",
+    "tz": "Asia/Qatar"
+  },
+  {
+    "name": "Abu Dhabi Grand Prix",
+    "country": "UAE",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-06",
+    "end_timestamp_utc": "2026-12-06T19:59:00+00:00",
+    "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
+    "tz": "Asia/Dubai"
+  }
+]

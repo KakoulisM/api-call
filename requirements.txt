@@ -1,0 +1,12 @@
+fastf1>=3.5.0
+pandas
+numpy
+plotly
+requests
+pymongo
+python-dotenv
+jsonschema
+pytest
+# Optional geometry libs used by scripts/build_track_reference.py and scripts/enrich_resample.py
+shapely
+pyproj

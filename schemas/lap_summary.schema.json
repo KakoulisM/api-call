@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Lap Summary",
+  "description": "Canonical per-lap summary generated from lap JSONs and telemetry.",
+  "type": "object",
+  "required": [
+    "season",
+    "event",
+    "session",
+    "driverId",
+    "lapNumber",
+    "lapTimeSec",
+    "isValid",
+    "missingTelemetry",
+    "sourceFile",
+    "fetchTimestamp"
+  ],
+  "properties": {
+    "season": {"type": "string"},
+    "event": {"type": "string"},
+    "session": {"type": "string"},
+    "driverId": {"type": "string"},
+    "lapNumber": {"type": "integer", "minimum": 0},
+    "stint": {"type": ["string", "number"]},
+    "lapTimeSec": {"type": ["number", "null"]},
+    "sectorTimes": {
+      "type": ["array", "null"],
+      "items": {"type": ["number", "null"]},
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "isValid": {"type": "boolean"},
+    "missingTelemetry": {"type": "boolean"},
+    "compound": {"type": ["string", "null"]},
+    "tyreLife": {"type": ["string", "number", "null"]},
+    "lapsSincePit": {"type": ["integer", "null"], "minimum": 0},
+    "maxSpeed": {"type": ["number", "null"]},
+    "avgSpeed": {"type": ["number", "null"]},
+    "pctThrottle": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "pctBrake": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "maxRPM": {"type": ["number", "null"]},
+    "sourceFile": {"type": "string"},
+    "fetchTimestamp": {"type": "string", "format": "date-time"},
+    "deltaToSessionBest": {"type": ["number", "null"]}
+  },
+  "additionalProperties": true
+}

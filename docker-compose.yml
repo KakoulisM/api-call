@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  fetcher:
+    build: .
+    container_name: api-fetcher
+    volumes:
+      - ./data:/app/data:rw
+    environment:
+      - PYTHONUNBUFFERED=1
+    env_file:
+      - .env
+    restart: unless-stopped
+    # Example: override command to run periodically or with args
+    # Default command runs the full pipeline via the entrypoint script.
+    # To override: uncomment and provide a custom command.
+    # command: ["python", "scripts/run_full_pipeline.py", "--mongo-uri", "${MONGODB_URI}"]
